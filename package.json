@@ -1,0 +1,24 @@
+{
+  "name": "openpet",
+  "version": "0.1.0",
+  "description": "开源桌宠引擎：2D 精灵 + 3D 机器人，大模型驱动、动作组合语法、自学习动作库",
+  "license": "MIT",
+  "type": "module",
+  "main": "sdk/openpet.js",
+  "exports": {
+    ".": "./sdk/openpet.js",
+    "./element": "./sdk/open-pet-element.js",
+    "./pet3d": "./pet3d/pet3d.js",
+    "./pet-life": "./pet-life.js"
+  },
+  "files": [
+    "sdk",
+    "pet3d",
+    "pet-life.js",
+    "pet-lite.html",
+    "docs",
+    "THIRD_PARTY.md"
+  ],
+  "keywords": ["desktop-pet", "3d", "llm", "agent", "three.js", "digital-human"],
+  "repository": "github:opensoulmate/openpet"
+}

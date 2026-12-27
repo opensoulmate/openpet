@@ -1,0 +1,17 @@
+{
+  "greet_morning": {
+    "seq": "wave+jump",
+    "speed": 1.1,
+    "note": "早安问好：挥手+轻跳（示例招式，可由 agent 归纳后写入）"
+  },
+  "celebrate": {
+    "seq": "jump+spin360+thumbsup",
+    "speed": 1.15,
+    "note": "庆祝：跳+转一圈+比赞"
+  },
+  "thinking_hard": {
+    "seq": "shake+pause+idle",
+    "speed": 0.9,
+    "note": "苦思：摇头+停顿+待机"
+  }
+}
